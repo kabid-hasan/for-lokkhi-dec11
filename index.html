@@ -1,0 +1,2082 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Starlight Birthday Surprise — For Fahima Asha (Lokkhi) • Dec 11</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Romantic Serif, Clean UI Sans, and Crisp Bengali Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Hind+Siliguri:wght@400;500;600&family=Noto+Serif+Bengali:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <script>
+    window.tailwind = window.tailwind || {};
+    window.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            midnight: {
+              950: '#050a18',
+              900: '#0b132b',
+              800: '#121c38',
+              700: '#1c2a4d',
+            },
+            starlight: {
+              100: '#fef9c3',
+              200: '#fef08a',
+              300: '#f6d37b',
+              400: '#eab308',
+              500: '#c89b3c',
+            },
+          },
+          fontFamily: {
+            display: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            bangla: ['"Noto Serif Bengali"', '"Hind Siliguri"', 'serif'],
+            banglaSans: ['"Hind Siliguri"', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --navy-deep: #050a18;
+      --navy-mid: #0b132b;
+      --navy-card: #121c38;
+      --gold-champagne: #f6d37b;
+      --gold-bright: #fef08a;
+      --gold-antique: #c89b3c;
+      --ivory: #f8fafc;
+      --ivory-soft: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: rgba(246, 211, 123, 0.15);
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--navy-deep);
+      color: var(--ivory);
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+      min-height: 100vh;
+    }
+
+    /* Ambient Starlight & Lantern Background Canvas */
+    #starlight-canvas,
+    #sparkle-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+    }
+    #starlight-canvas { z-index: 0; }
+    #sparkle-canvas { z-index: 60; }
+
+    /* Luxury Glassmorphism Cards */
+    .glass-card {
+      background: linear-gradient(155deg, rgba(18, 28, 56, 0.82) 0%, rgba(11, 19, 43, 0.90) 100%);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border: 1px solid rgba(246, 211, 123, 0.22);
+      box-shadow: 0 20px 50px rgba(2, 6, 20, 0.65), inset 0 1px 0 rgba(254, 240, 138, 0.12);
+    }
+
+    .gold-foil-text {
+      background: linear-gradient(135deg, #fef08a 0%, #f6d37b 45%, #d4a346 75%, #fef9c3 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #f6d37b 0%, #eab308 55%, #c89b3c 100%);
+      color: #050a18;
+      box-shadow: 0 8px 28px rgba(234, 179, 8, 0.32), inset 0 1px 1px rgba(255, 255, 255, 0.6);
+      transition: transform 600ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 600ms cubic-bezier(0.22, 1, 0.36, 1), filter 400ms ease;
+    }
+    .gold-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 34px rgba(246, 211, 123, 0.48), inset 0 1px 2px rgba(255, 255, 255, 0.75);
+      filter: brightness(1.06);
+    }
+    .gold-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .gold-outline-btn {
+      background: rgba(18, 28, 56, 0.65);
+      border: 1px solid rgba(246, 211, 123, 0.4);
+      color: #f6d37b;
+      transition: all 600ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .gold-outline-btn:hover {
+      background: rgba(246, 211, 123, 0.14);
+      border-color: rgba(254, 240, 138, 0.75);
+      color: #fef08a;
+    }
+
+    /* Gentle Cinematic Transitions */
+    .reveal-fade {
+      transition: opacity 900ms cubic-bezier(0.22, 1, 0.36, 1), transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    .animate-gentle-float {
+      animation: gentleFloat 5s ease-in-out infinite;
+    }
+
+    @keyframes starPulse {
+      0%, 100% { filter: drop-shadow(0 0 6px rgba(246, 211, 123, 0.55)); transform: scale(1); }
+      50% { filter: drop-shadow(0 0 14px rgba(254, 240, 138, 0.95)); transform: scale(1.08); }
+    }
+    .star-active {
+      animation: starPulse 2.8s ease-in-out infinite;
+    }
+
+    @keyframes paragraphIn {
+      0% { opacity: 0; transform: translateY(14px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    .para-stagger {
+      opacity: 0;
+      animation: paragraphIn 800ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Candle Flame Flicker */
+    @keyframes flameFlicker {
+      0%, 100% { transform: scaleY(1) scaleX(1) rotate(-1.5deg); opacity: 0.95; }
+      33% { transform: scaleY(1.12) scaleX(0.92) rotate(2deg); opacity: 1; }
+      66% { transform: scaleY(0.94) scaleX(1.05) rotate(-1deg); opacity: 0.9; }
+    }
+    .candle-flame {
+      transform-origin: center bottom;
+      animation: flameFlicker 1.3s ease-in-out infinite;
+    }
+
+    @keyframes smokeRise {
+      0% { opacity: 0.7; transform: translateY(0) scale(0.7); }
+      100% { opacity: 0; transform: translateY(-28px) scale(1.7); }
+    }
+    .candle-smoke {
+      animation: smokeRise 1.6s ease-out forwards;
+    }
+
+    /* Wax Seal Glow */
+    @keyframes sealPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(246, 211, 123, 0.45), 0 10px 30px rgba(234, 179, 8, 0.3); }
+      50% { box-shadow: 0 0 0 14px rgba(246, 211, 123, 0), 0 14px 36px rgba(246, 211, 123, 0.45); }
+    }
+    .wax-seal-pulse {
+      animation: sealPulse 2.8s infinite;
+    }
+
+    @keyframes gentleShake {
+      0%, 100% { transform: translateX(0); }
+      20%, 60% { transform: translateX(-6px); }
+      40%, 80% { transform: translateX(6px); }
+    }
+    .animate-shake {
+      animation: gentleShake 0.42s ease-in-out;
+    }
+
+    /* Sleek Luxury Moment Selector Cards (2-Column Grid) */
+    .moment-tile {
+      background: linear-gradient(155deg, rgba(16, 25, 50, 0.86) 0%, rgba(9, 15, 34, 0.94) 100%);
+      border: 1px solid rgba(246, 211, 123, 0.18);
+      box-shadow: 0 12px 32px rgba(2, 6, 20, 0.55);
+      transition: transform 450ms cubic-bezier(0.22, 1, 0.36, 1),
+                  border-color 450ms ease,
+                  box-shadow 450ms ease,
+                  background 450ms ease;
+    }
+    .moment-tile:not(.active):hover {
+      transform: translateY(-3px);
+      border-color: rgba(246, 211, 123, 0.48);
+      box-shadow: 0 18px 40px rgba(2, 6, 20, 0.72), 0 0 24px rgba(246, 211, 123, 0.12);
+    }
+    .moment-tile.active {
+      background: linear-gradient(155deg, rgba(20, 31, 62, 0.94) 0%, rgba(10, 18, 40, 0.97) 100%);
+      border-color: rgba(246, 211, 123, 0.68);
+      box-shadow: 0 22px 55px rgba(2, 6, 20, 0.82), 0 0 30px rgba(246, 211, 123, 0.18), inset 0 1px 0 rgba(254, 240, 138, 0.2);
+    }
+
+    /* Smooth accordion for Final Wish Card reveal */
+    .wish-reveal-panel {
+      display: grid;
+      grid-template-rows: 0fr;
+      opacity: 0;
+      transition: grid-template-rows 900ms cubic-bezier(0.22, 1, 0.36, 1), opacity 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .wish-reveal-panel.open {
+      grid-template-rows: 1fr;
+      opacity: 1;
+    }
+    .wish-reveal-inner {
+      overflow: hidden;
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: #050a18; }
+    ::-webkit-scrollbar-thumb { background: rgba(246, 211, 123, 0.3); border-radius: 999px; }
+  </style>
+</head>
+<body class="antialiased selection:bg-starlight-300/30 selection:text-starlight-100">
+
+  <!-- Background Animated Starlight + Rising Golden Lanterns Canvas -->
+  <canvas id="starlight-canvas" aria-hidden="true"></canvas>
+  <!-- Interactive Sparkle, Confetti & Floating Hearts Canvas -->
+  <canvas id="sparkle-canvas" aria-hidden="true"></canvas>
+
+  <!-- Toast Notification (replaces alert/confirm) -->
+  <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-[80] pointer-events-none w-[90%] max-w-md flex justify-center">
+    <div id="toast-box" class="opacity-0 translate-y-4 transition-all duration-500 glass-card border-starlight-300/50 rounded-full px-5 py-3 text-center text-sm text-starlight-100 shadow-2xl flex items-center gap-2">
+      <span id="toast-text"></span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- 1. OPENING BIRTHDAY SURPRISE REVEAL (Full-screen Overlay)             -->
+  <!-- ===================================================================== -->
+  <section id="opening-overlay" class="fixed inset-0 z-50 flex flex-col items-center justify-center px-4 sm:px-6 py-6 text-center bg-gradient-to-b from-[#050a18]/92 via-[#0b132b]/88 to-[#050a18]/95 backdrop-blur-sm transition-all duration-1000 overflow-y-auto">
+    <!-- Crescent Moon Glow -->
+    <div class="relative mb-3 animate-gentle-float">
+      <div class="absolute inset-0 rounded-full bg-starlight-300/20 blur-2xl scale-150"></div>
+      <svg class="w-12 h-12 sm:w-16 sm:h-16 relative text-starlight-300 drop-shadow-[0_0_18px_rgba(246,211,123,0.65)]" viewBox="0 0 64 64" fill="none">
+        <path d="M36.5 10.5C25.5 12.2 17 21.7 17 33.2C17 45.8 27.2 56 39.8 56C46.7 56 52.9 52.9 57.1 48C53.9 49.2 50.4 49.8 46.7 49.5C34.8 48.6 25.8 38.2 26.7 26.3C27.2 19.8 31 14.2 36.5 10.5Z" fill="url(#moonGrad)" />
+        <path d="M46 14L47.5 18.5L52 20L47.5 21.5L46 26L44.5 21.5L40 20L44.5 18.5L46 14Z" fill="#fef08a" />
+        <circle cx="53" cy="29" r="1.5" fill="#f6d37b" />
+        <defs>
+          <linearGradient id="moonGrad" x1="17" y1="10" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#fef9c3" />
+            <stop offset="0.5" stop-color="#f6d37b" />
+            <stop offset="1" stop-color="#c89b3c" />
+          </linearGradient>
+        </defs>
+      </svg>
+    </div>
+
+    <!-- Golden Badge -->
+    <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-starlight-300/40 bg-midnight-800/70 text-[10px] sm:text-xs tracking-[0.22em] uppercase text-starlight-200 mb-3">
+      <span>✦</span>
+      <span>DECEMBER 11 • MIDNIGHT SURPRISE</span>
+      <span>✦</span>
+    </div>
+
+    <!-- Main Heading -->
+    <h1 class="font-display text-3xl sm:text-5xl md:text-6xl font-semibold tracking-wide gold-foil-text leading-tight mb-1.5">
+      Happy Birthday, Fahima Asha
+    </h1>
+    <p class="font-display italic text-base sm:text-xl text-slate-200/90 max-w-xl mb-5">
+      A Sky Full of Starlight for My Lokkhi — From Kabid Fahim
+    </p>
+
+    <!-- LIVE TIME REMAINING STATUS — BOTH BANGLADESH & CHINA -->
+    <div class="w-full max-w-3xl mb-5 space-y-3">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-3.5 text-left">
+
+        <!-- Card 1: Bangladesh Time (Dhaka • BST, UTC+6) -->
+        <div class="glass-card rounded-2xl p-4 sm:p-5 border border-starlight-300/35">
+          <div class="flex items-start justify-between gap-2 mb-2.5">
+            <div>
+              <div class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-starlight-300 font-semibold">
+                Bangladesh Time • Dhaka (BST, UTC+6)
+              </div>
+              <div class="font-display italic text-sm sm:text-base text-slate-200/90">
+                Fahima Asha's Sky • Her Midnight
+              </div>
+            </div>
+            <span class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-starlight-300/15 border border-starlight-300/35 text-[10px] text-starlight-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-starlight-300 animate-pulse"></span> LIVE
+            </span>
+          </div>
+
+          <!-- Current BD Date & Clock -->
+          <div class="mb-3 pb-2.5 border-b border-starlight-300/15">
+            <div id="bd-date-display" class="text-[11px] sm:text-xs text-slate-300/85">--</div>
+            <div id="clock-dhaka" class="font-display text-2xl sm:text-3xl font-semibold text-starlight-100 tracking-wide">--:--:-- --</div>
+          </div>
+
+          <!-- Dynamic Countdown / Count-Up Timer (BD) -->
+          <div id="bd-timer-label" class="text-[10px] uppercase tracking-[0.18em] text-starlight-300/90 mb-1.5 font-medium">
+            TIME REMAINING UNTIL HER MIDNIGHT (12:00 AM BD):
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-center mb-3">
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="bd-days" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">DAYS</div>
+            </div>
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="bd-hours" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">HOURS</div>
+            </div>
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="bd-mins" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">MINS</div>
+            </div>
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="bd-secs" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">SECS</div>
+            </div>
+          </div>
+
+          <!-- Dynamic BD Status Badge -->
+          <div id="bd-status-badge" class="rounded-xl bg-starlight-300/10 border border-starlight-300/30 px-3 py-1.5 text-[11px] sm:text-xs text-starlight-200 text-center font-medium">
+            Waiting for 12:00 AM BD (2:00 AM China)
+          </div>
+        </div>
+
+        <!-- Card 2: China Time (Guilin / Beijing • CST, UTC+8) -->
+        <div class="glass-card rounded-2xl p-4 sm:p-5 border border-starlight-300/35">
+          <div class="flex items-start justify-between gap-2 mb-2.5">
+            <div>
+              <div class="text-[10px] sm:text-[11px] uppercase tracking-[0.18em] text-starlight-300 font-semibold">
+                China Time • Guilin / Beijing (CST, UTC+8)
+              </div>
+              <div class="font-display italic text-sm sm:text-base text-slate-200/90">
+                Kabid's Sky • 2 Hours Ahead
+              </div>
+            </div>
+            <span class="shrink-0 inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-starlight-300/15 border border-starlight-300/35 text-[10px] text-starlight-200">
+              <span class="w-1.5 h-1.5 rounded-full bg-starlight-300 animate-pulse"></span> LIVE
+            </span>
+          </div>
+
+          <!-- Current CN Date & Clock -->
+          <div class="mb-3 pb-2.5 border-b border-starlight-300/15">
+            <div id="cn-date-display" class="text-[11px] sm:text-xs text-slate-300/85">--</div>
+            <div id="clock-beijing" class="font-display text-2xl sm:text-3xl font-semibold text-starlight-100 tracking-wide">--:--:-- --</div>
+          </div>
+
+          <!-- Dynamic Countdown / Count-Up Timer (CN) -->
+          <div id="cn-timer-label" class="text-[10px] uppercase tracking-[0.18em] text-starlight-300/90 mb-1.5 font-medium">
+            TIME REMAINING UNTIL DEC 11 IN CHINA (12:00 AM CN):
+          </div>
+          <div class="grid grid-cols-4 gap-2 text-center mb-3">
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="cn-days" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">DAYS</div>
+            </div>
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="cn-hours" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">HOURS</div>
+            </div>
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="cn-mins" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">MINS</div>
+            </div>
+            <div class="rounded-xl bg-midnight-950/75 border border-starlight-300/25 py-2 px-1">
+              <div id="cn-secs" class="font-display text-xl sm:text-2xl font-semibold gold-foil-text leading-none">00</div>
+              <div class="text-[9px] uppercase tracking-wider text-slate-400 mt-1">SECS</div>
+            </div>
+          </div>
+
+          <!-- Dynamic CN Status Badge -->
+          <div id="cn-status-badge" class="rounded-xl bg-starlight-300/10 border border-starlight-300/30 px-3 py-1.5 text-[11px] sm:text-xs text-starlight-200 text-center font-medium">
+            Waiting for 12:00 AM China (+2h Ahead)
+          </div>
+        </div>
+      </div>
+
+      <!-- Slim Golden Sync Status Bar -->
+      <div class="glass-card rounded-full px-4 py-2 border border-starlight-300/35 text-[11px] sm:text-xs text-starlight-200/95 text-center">
+        ✦ Midnight Reveal Sync: <span class="font-semibold text-starlight-100">Dec 11 • 12:00 AM BD = 2:00 AM CN</span> — Two hours ahead on the clock, never a second apart at heart. ✦
+      </div>
+    </div>
+
+    <!-- Optional Sealed Lock Notice (shown only if allowPreviewBeforeMidnight is false and before BD midnight) -->
+    <div id="midnight-lock-box" class="hidden glass-card rounded-2xl px-6 py-3.5 max-w-md w-full mb-4 border border-starlight-300/40">
+      <p class="text-xs uppercase tracking-widest text-starlight-300 mb-1">Envelope Sealed Until Midnight • Bangladesh Time</p>
+      <p class="text-xs text-slate-300/85">Come back when the Bangladesh countdown reaches 00:00:00 ✨</p>
+    </div>
+
+    <!-- Ornate Wax-Sealed Password Gate Card -->
+    <div id="envelope-cta-wrap" class="flex flex-col items-center w-full max-w-md">
+      <form id="password-gate-form" novalidate class="relative glass-card rounded-3xl px-6 py-5 sm:px-8 sm:py-6 border border-starlight-300/50 transition-all duration-500 w-full">
+        <div class="flex items-center justify-center mb-3">
+          <div class="w-12 h-12 rounded-full bg-gradient-to-br from-starlight-200 via-starlight-300 to-starlight-500 flex items-center justify-center wax-seal-pulse shadow-lg">
+            <svg class="w-6 h-6 text-midnight-950" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+            </svg>
+          </div>
+        </div>
+
+        <label for="surprise-password-input" class="block text-[11px] uppercase tracking-[0.22em] text-starlight-200/90 mb-2">
+          Enter Secret Password to Unlock ✨
+        </label>
+
+        <div class="relative mb-3">
+          <input
+            id="surprise-password-input"
+            type="password"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="Enter password..."
+            aria-label="Enter secret password"
+            class="w-full rounded-full bg-midnight-950/85 border border-starlight-300/40 focus:border-starlight-200 focus:outline-none focus:ring-2 focus:ring-starlight-300/30 pl-4 pr-11 py-2.5 text-sm text-center text-starlight-100 placeholder-slate-400/60 transition"
+          />
+          <button
+            id="toggle-password-visibility"
+            type="button"
+            aria-label="Show or hide password"
+            class="absolute right-3 top-1/2 -translate-y-1/2 text-xs text-starlight-300/80 hover:text-starlight-100 px-1.5 py-1 rounded-full cursor-pointer transition"
+          >
+            👁️
+          </button>
+        </div>
+
+        <p id="password-error-msg" class="hidden text-xs text-rose-300 mb-2.5">
+          Wrong password — please enter the exact secret password ✨
+        </p>
+
+        <button id="open-surprise-btn" type="submit" class="gold-btn rounded-full px-6 py-2.5 text-sm sm:text-base font-semibold tracking-wide inline-flex items-center justify-center gap-2 w-full cursor-pointer">
+          <span>Unlock &amp; Open Birthday Surprise ✨</span>
+        </button>
+
+        <p class="mt-2.5 text-[11px] text-slate-300/75">Break the golden wax seal &amp; play the music box</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- MAIN EXPERIENCE CONTAINER (Revealed after opening envelope)           -->
+  <!-- ===================================================================== -->
+  <div id="main-experience" class="relative z-10 opacity-0 pointer-events-none transition-opacity duration-1000">
+
+    <!-- Sticky Top Navigation Bar -->
+    <header class="sticky top-0 z-40 bg-midnight-950/85 backdrop-blur-md border-b border-starlight-300/15">
+      <div class="max-w-5xl mx-auto px-3 sm:px-6 py-2.5 flex items-center justify-between gap-2">
+        <a href="#moments-section" class="flex items-center gap-2 shrink-0">
+          <span class="text-starlight-300 text-lg">✦</span>
+          <span class="font-display text-lg sm:text-xl font-semibold gold-foil-text hidden sm:inline">For Lokkhi</span>
+        </a>
+
+        <nav class="flex items-center gap-1 sm:gap-2 overflow-x-auto no-scrollbar">
+          <a href="#moments-section" class="px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm text-slate-200 hover:text-starlight-200 hover:bg-starlight-300/10 focus:outline-none focus-visible:ring-1 focus-visible:ring-starlight-300/60 transition whitespace-nowrap">5 Moments</a>
+          <a href="#cake-section" class="px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm text-slate-200 hover:text-starlight-200 hover:bg-starlight-300/10 focus:outline-none focus-visible:ring-1 focus-visible:ring-starlight-300/60 transition whitespace-nowrap">Birthday Cake</a>
+          <a href="#wish-card-section" class="px-2.5 sm:px-3.5 py-1.5 rounded-full text-xs sm:text-sm text-slate-200 hover:text-starlight-200 hover:bg-starlight-300/10 focus:outline-none focus-visible:ring-1 focus-visible:ring-starlight-300/60 transition whitespace-nowrap">Wish Card</a>
+        </nav>
+
+        <!-- Music Box Audio Toggle -->
+        <button id="audio-toggle-btn" type="button" aria-label="Toggle Music Box" class="shrink-0 inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full border border-starlight-300/35 bg-midnight-800/80 text-starlight-200 text-xs sm:text-sm hover:bg-starlight-300/15 transition cursor-pointer">
+          <span id="audio-icon">🎵</span>
+          <span id="audio-label" class="hidden sm:inline">Playing</span>
+        </button>
+      </div>
+
+      <!-- Compact Live Dual-Timezone Countdown / Status Pill -->
+      <div class="border-t border-starlight-300/10 bg-midnight-900/70 px-3 py-1.5">
+        <div id="header-dual-status" class="max-w-5xl mx-auto flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-[11px] text-starlight-200/90">
+          <span>🇧🇩 BD: <strong id="pill-bd-time" class="text-starlight-100">--:--</strong> (<span id="pill-bd-rem">--</span>)</span>
+          <span class="hidden sm:inline text-starlight-300/40">|</span>
+          <span>🇨🇳 CN: <strong id="pill-cn-time" class="text-starlight-100">--:--</strong> (<span id="pill-cn-rem">--</span>)</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-4 sm:px-6 pt-8 pb-24 space-y-20 sm:space-y-28">
+
+      <!-- =================================================================== -->
+      <!-- 2. FIVE STARLIGHT MOMENTS (Inline Expanding Headline Boxes)          -->
+      <!-- =================================================================== -->
+      <section id="moments-section" class="scroll-mt-24 space-y-6 sm:space-y-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-3">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full border border-starlight-300/35 bg-midnight-800/70 text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-starlight-200">
+              <span>✦</span>
+              <span>Across the Miles • Five Chapters</span>
+              <span>✦</span>
+            </div>
+            <h2 class="font-display text-3xl sm:text-5xl font-semibold gold-foil-text leading-tight">
+              Five Starlight Moments
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300/80 max-w-xl">
+              Tap any moment box below to open its photo and letter right inside — each one stays open until you choose another or close it.
+            </p>
+          </div>
+
+          <div class="self-start sm:self-end shrink-0 px-3.5 py-1.5 rounded-full border border-starlight-300/30 bg-midnight-800/75 text-xs text-starlight-200">
+            <span id="stars-lit-counter">0 of 5 Moments Opened</span>
+          </div>
+        </div>
+
+        <!-- Hidden Photo Picker Input for Moment Photo Customization -->
+        <input id="moment-photo-input" type="file" accept="image/*" class="hidden" />
+
+        <!-- 2-Column Sleek Moment Headline Boxes (Expands Inline on Click) -->
+        <div id="moment-cards-grid" class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-5"></div>
+      </section>
+
+      <!-- =================================================================== -->
+      <!-- 3. GRAND FINALE — INTERACTIVE BIRTHDAY CAKE & WISH CARD             -->
+      <!-- =================================================================== -->
+      <section id="finale-section" class="space-y-16 sm:space-y-24">
+
+        <!-- Interactive Starlight Birthday Cake with 5 Flickering Candles -->
+        <div id="cake-section" class="scroll-mt-24 glass-card rounded-[2rem] p-5 sm:p-8 text-center space-y-5 border border-starlight-300/35 relative overflow-hidden">
+          <div class="space-y-1.5">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full border border-starlight-300/35 bg-midnight-800/70 text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-starlight-200">
+              <span>✦</span>
+              <span>Make a Midnight Wish</span>
+              <span>✦</span>
+            </div>
+            <h2 class="font-display text-2xl sm:text-4xl font-semibold gold-foil-text">
+              Blow Out Your Starlight Candles
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-300/80 max-w-md mx-auto">
+              Close your eyes, make a wish for the year ahead, and tap each glowing candle (or use the button below).
+            </p>
+          </div>
+
+          <!-- Natural-Sized Midnight-Navy & Antique-Gold SVG Cake -->
+          <div class="relative max-w-[270px] sm:max-w-[310px] mx-auto pt-1 pb-1 select-none">
+            <div id="cake-ambient-glow" class="absolute inset-x-10 top-5 h-28 rounded-full bg-starlight-300/15 blur-2xl transition-opacity duration-700 pointer-events-none"></div>
+            <svg id="birthday-cake-svg" viewBox="0 0 360 268" class="w-full h-auto relative z-10 overflow-visible" role="img" aria-label="Interactive Birthday Cake with 5 Candles">
+              <defs>
+                <linearGradient id="cakeGoldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#fef9c3" />
+                  <stop offset="45%" stop-color="#f6d37b" />
+                  <stop offset="100%" stop-color="#c89b3c" />
+                </linearGradient>
+                <linearGradient id="cakeTierDark" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#182852" />
+                  <stop offset="100%" stop-color="#0b132b" />
+                </linearGradient>
+                <linearGradient id="cakeTierMid" x1="0%" y1="0%" x2="0%" y2="100%">
+                  <stop offset="0%" stop-color="#1e3163" />
+                  <stop offset="100%" stop-color="#101b3b" />
+                </linearGradient>
+                <radialGradient id="flameGlowGrad" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#fef08a" stop-opacity="0.65" />
+                  <stop offset="60%" stop-color="#f6d37b" stop-opacity="0.18" />
+                  <stop offset="100%" stop-color="#f6d37b" stop-opacity="0" />
+                </radialGradient>
+              </defs>
+
+              <!-- Ornate Golden Cake Stand -->
+              <ellipse cx="180" cy="252" rx="74" ry="8" fill="url(#cakeGoldGrad)" opacity="0.85" />
+              <path d="M168 226 L192 226 L198 250 L162 250 Z" fill="url(#cakeGoldGrad)" opacity="0.9" />
+              <ellipse cx="180" cy="224" rx="138" ry="11" fill="#0e1836" stroke="url(#cakeGoldGrad)" stroke-width="2" />
+
+              <!-- Bottom Tier -->
+              <rect x="68" y="158" width="224" height="64" rx="12" fill="url(#cakeTierDark)" stroke="rgba(246,211,123,0.45)" stroke-width="1.5" />
+              <!-- Scalloped Gold Frosting on Bottom Tier -->
+              <path d="M70 166 Q88 179 106 166 Q124 179 142 166 Q161 179 180 166 Q199 179 218 166 Q236 179 254 166 Q272 179 290 166" fill="none" stroke="url(#cakeGoldGrad)" stroke-width="2.2" stroke-linecap="round" />
+              <!-- Starlight Dots on Bottom Tier -->
+              <circle cx="106" cy="195" r="2.2" fill="#fef08a" opacity="0.85" />
+              <circle cx="143" cy="195" r="2.2" fill="#f6d37b" opacity="0.85" />
+              <circle cx="180" cy="195" r="2.6" fill="#fef9c3" />
+              <circle cx="217" cy="195" r="2.2" fill="#f6d37b" opacity="0.85" />
+              <circle cx="254" cy="195" r="2.2" fill="#fef08a" opacity="0.85" />
+
+              <!-- Top Tier -->
+              <rect x="98" y="104" width="164" height="54" rx="10" fill="url(#cakeTierMid)" stroke="rgba(246,211,123,0.55)" stroke-width="1.5" />
+              <!-- Scalloped Gold Frosting on Top Tier -->
+              <path d="M100 111 Q116 122 132 111 Q148 122 164 111 Q180 122 196 111 Q212 122 228 111 Q244 122 260 111" fill="none" stroke="url(#cakeGoldGrad)" stroke-width="2" stroke-linecap="round" />
+              <!-- Inscription on Top Tier -->
+              <text x="180" y="140" text-anchor="middle" fill="#fef08a" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="16" letter-spacing="1.4">
+                Happy Birthday Lokkhi
+              </text>
+
+              <!-- 5 Interactive Candles Container (Populated by JS) -->
+              <g id="cake-candles-group"></g>
+            </svg>
+          </div>
+
+          <!-- Candle Status & Interactive Button -->
+          <div class="space-y-3.5">
+            <p id="cake-status-text" class="font-display italic text-base sm:text-lg text-starlight-200">
+              5 of 5 starlight candles glowing — tap a candle to blow it out ✨
+            </p>
+            <div class="flex flex-wrap items-center justify-center gap-3">
+              <button id="blow-candles-btn" type="button" class="gold-btn rounded-full px-6 py-2.5 text-xs sm:text-sm font-semibold cursor-pointer">
+                Blow Out All Candles 🎂
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ornate Final Birthday Wish Card -->
+        <div id="wish-card-section" class="scroll-mt-24 relative glass-card rounded-[2rem] p-6 sm:p-10 md:p-12 border-2 border-starlight-300/45 shadow-[0_25px_70px_rgba(2,6,20,0.85)] overflow-hidden">
+          <!-- Gold-Foil Corner Filigree Accents -->
+          <svg class="absolute top-3 left-3 w-12 h-12 text-starlight-300/50 pointer-events-none" viewBox="0 0 60 60" fill="none">
+            <path d="M4 56V14C4 8.5 8.5 4 14 4H56" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="14" cy="14" r="2.5" fill="currentColor" />
+          </svg>
+          <svg class="absolute top-3 right-3 w-12 h-12 text-starlight-300/50 pointer-events-none rotate-90" viewBox="0 0 60 60" fill="none">
+            <path d="M4 56V14C4 8.5 8.5 4 14 4H56" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="14" cy="14" r="2.5" fill="currentColor" />
+          </svg>
+          <svg class="absolute bottom-3 left-3 w-12 h-12 text-starlight-300/50 pointer-events-none -rotate-90" viewBox="0 0 60 60" fill="none">
+            <path d="M4 56V14C4 8.5 8.5 4 14 4H56" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="14" cy="14" r="2.5" fill="currentColor" />
+          </svg>
+          <svg class="absolute bottom-3 right-3 w-12 h-12 text-starlight-300/50 pointer-events-none rotate-180" viewBox="0 0 60 60" fill="none">
+            <path d="M4 56V14C4 8.5 8.5 4 14 4H56" stroke="currentColor" stroke-width="1.5" />
+            <circle cx="14" cy="14" r="2.5" fill="currentColor" />
+          </svg>
+
+          <!-- Wish Card Header -->
+          <div class="text-center mb-7">
+            <div class="text-xs uppercase tracking-[0.26em] text-starlight-300/90 mb-2">My Forever Wish For You • December 11</div>
+            <h2 class="font-display text-3xl sm:text-5xl font-semibold gold-foil-text">
+              Happy Birthday, Fahima Asha
+            </h2>
+            <div class="w-24 h-px bg-gradient-to-r from-transparent via-starlight-300/70 to-transparent mx-auto mt-4"></div>
+          </div>
+
+          <!-- Opening Visible Love Note -->
+          <div class="max-w-2xl mx-auto space-y-5 text-[16px] sm:text-lg leading-[1.9] text-slate-100 font-light">
+            <p id="wish-opening-text" class="font-display italic text-2xl sm:text-3xl text-starlight-200 text-center sm:text-left"></p>
+
+            <!-- Reveal Full Message Button -->
+            <div id="reveal-wish-btn-wrap" class="text-center py-2">
+              <button id="reveal-wish-btn" type="button" class="gold-btn rounded-full px-7 py-3 text-sm sm:text-base font-semibold cursor-pointer">
+                Tap to reveal full message ✨
+              </button>
+            </div>
+
+            <!-- Unfurling Full Love Note -->
+            <div id="wish-reveal-panel" class="wish-reveal-panel">
+              <div class="wish-reveal-inner space-y-5">
+                <div id="wish-full-text" class="space-y-5 text-center sm:text-left"></div>
+              </div>
+            </div>
+
+            <!-- Golden Divider & Signature -->
+            <div class="pt-5 border-t border-starlight-300/25 flex justify-end">
+              <p id="wish-signature" class="font-display italic text-2xl sm:text-3xl text-starlight-200"></p>
+            </div>
+          </div>
+
+          <!-- Wish Card Action Buttons -->
+          <div class="mt-9 flex flex-wrap items-center justify-center gap-3.5">
+            <button id="save-wish-card-btn" type="button" class="gold-btn rounded-full px-6 py-3 text-sm sm:text-base font-semibold cursor-pointer">
+              Save Birthday Wish Card (PNG) 💌
+            </button>
+            <button id="send-hug-btn" type="button" class="gold-outline-btn rounded-full px-6 py-3 text-sm sm:text-base font-medium cursor-pointer">
+              Send a Starlight Hug 💛
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Subtle Footer -->
+    <footer class="text-center pb-10 px-4 text-xs text-slate-400/80">
+      Crafted under the midnight stars for <span class="text-starlight-200">Fahima Asha (Lokkhi)</span> • December 11 • Always yours, <span class="text-starlight-200">Kabid Fahim</span>
+    </footer>
+  </div>
+
+  <!-- Hidden High-Res Canvas for Exporting the Final Birthday Wish Card PNG -->
+  <canvas id="wish-export-canvas" width="1200" height="1500" class="hidden"></canvas>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: CONFIG, AUDIO, CANVAS SKY, MOMENTS, STUDIO, CAKE & WISH   -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * =========================================================================
+     * SURPRISE_CONFIG — Easily customize names, dates, photos, and messages
+     * =========================================================================
+     */
+    const SURPRISE_CONFIG = {
+      herName: "Fahima Asha",
+      nickname: "Lokkhi",
+      myName: "Kabid Fahim",
+      entryPassword: "Kabid Fahim 💙💜 Fahima Asha",
+      birthdayDate: "December 11",
+      bdTargetISO: "2026-12-11T00:00:00+06:00",
+      cnTargetISO: "2026-12-11T00:00:00+08:00",
+      allowPreviewBeforeMidnight: true, // Set to false to seal the envelope until Bangladesh midnight
+      showPhotoPickerButton: true,      // Set to false to hide 'Choose Photo' before publishing
+
+      moments: [
+        {
+          id: 1,
+          title: "Where My Peace Begins",
+          photoPath: "PHOTO-2026-12-07-15-12-17.jpg",
+          fallbackPhotoPath: "images/photo1.jpg",
+          objectPosition: "center 22%",
+          captionBangla: "তুমি আমার সবচেয়ে সুন্দর অধ্যায়",
+          captionTranslation: "(You are my most beautiful chapter.)",
+          paragraphs: [
+            "Happy Birthday, Fahima Asha—my Lokkhi. Even though miles of sky separate us tonight, my heart is sitting right beside you as December 11 begins. তোমার জন্মদিনটা আমার কাছে শুধু একটা তারিখ নয়, এটা সেই দিন যেদিন আমার পৃথিবীটা আলোয় ভরে ওঠার কথা ছিল।",
+            "Every smile you share, every quiet prayer you whisper, and every gentle way you care for me makes my life brighter than any star in the midnight sky. Tonight is all about celebrating you—your kind heart, your strength, and every dream waiting ahead of you. Thank you for being mine, Lokkhi."
+          ]
+        },
+        {
+          id: 2,
+          title: "Two Hours Ahead, Still Right Beside You",
+          photoPath: "images/photo2.jpg",
+          fallbackPhotoPath: "",
+          captionBangla: "হাজার মাইল দূরে, তবুও হৃদয়ের সবচেয়ে কাছে।",
+          captionTranslation: "(Thousands of miles away, yet closest to the heart.)",
+          paragraphs: [
+            "The clock on my desk is always two hours ahead of yours, and there are thousands of miles between my window and your sky. Yet somehow, my heart never learned how to be far from you. রাত যত গভীর হয়, তোমাকে তত বেশি মনে পড়ে।",
+            "I know how heavy the nights feel when you're carrying so much stress and quietly wondering if we'll make it through. Whenever that fear of losing me creeps in, look up at the night sky in Bangladesh and breathe. I am looking at the very same moon—already two hours into tomorrow, working quietly to build the future that brings me back to you. No distance, no silence, and no hard season can take me away from you. Even from miles away, I am still holding your hand, and I am never letting go."
+          ]
+        },
+        {
+          id: 3,
+          title: "Your Smile, My Favorite Light",
+          photoPath: "images/photo3.jpg",
+          captionBangla: "তোমার হাসিটুকুই আমার পৃথিবী।",
+          captionTranslation: "(Your smile alone is my whole world.)",
+          paragraphs: [
+            "If I could freeze one thing in time forever, it would be the way your eyes light up when you laugh without holding back. তোমার ওই একটুখানি হাসি দেখলে আমার সব ক্লান্তি নিমিষেই হারিয়ে যায়।",
+            "I know how much stress you carry quietly on your shoulders, and how easily worry and fear try to steal your peace. Even on the heavy days when you feel like guarding your heart, please never let anything dim that light. Distance steals a lot of small moments from us, so I keep every photo of you smiling close to my heart like a quiet treasure no one else can touch. Protecting that smile is my promise to you—through every hard day and every storm, I am staying right beside you until the day I can make you laugh right in front of me instead of through a screen."
+          ]
+        },
+        {
+          id: 4,
+          title: "Never Letting Go",
+          photoPath: "images/photo4.jpg",
+          captionBangla: "যত ঝড়ই আসুক, আমি তোমার পাশেই আছি।",
+          captionTranslation: "(No matter how many storms come, I am right beside you.)",
+          paragraphs: [
+            "I know there are quiet, heavy nights when the distance feels cruel, when the weight of the world asks too much of your soft heart, and a scary voice inside whispers that you might lose me. Please, Lokkhi, on those nights, open this star, close your eyes for a second, and let one truth sink deep into your soul: আমি কখনো তোমার হাত ছাড়ব না।",
+            "Even when you feel exhausted, even when fear makes you want to step back just to protect yourself from getting hurt, I am not going anywhere. You are not just a chapter in my life—you are the home my heart always runs back to. Don't ever think you have to carry everything alone, and don't ever be afraid of losing me. তুমি আমার ছিলে, আছো, আর সারাজীবন আমারই থাকবে। Through every silence, every tear, and every storm, remember this—your Kabid belongs only to you. I choose you today, I will choose you tomorrow, and I am yours for every breath I have left."
+          ]
+        },
+        {
+          id: 5,
+          title: "Every Tomorrow With You",
+          photoPath: "images/photo5.jpg",
+          captionBangla: "আমাদের আগামীটা হবে শুধু একসাথে।",
+          captionTranslation: "(Our tomorrow will be only together.)",
+          paragraphs: [
+            "Right now, our nights stay quiet because we can't talk freely, so we live inside stolen minutes during your university hours—waiting patiently for those precious moments when you finally find time to call me. You have no idea what those calls mean to me, Lokkhi. The second my phone rings during your university day and I hear your voice, all the distance disappears—in that moment, I feel with all my heart that you are truly mine.",
+            "Even though we live on counted seconds and screens that can never hold you the way my arms ache to, those brief calls give me all the strength I need in this faraway land. Every single day I spend studying, struggling, and building myself from the ground up is my quiet promise to you. I am not just waiting for luck; I am working every day to become someone who can stand proudly before the whole world and ask for your hand forever. একদিন আর কোনো দূরত্ব থাকবে না, কোনো বিদায় থাকবে না—শুধু তুমি, আমি, আর আমাদের ছোট্ট শান্তির সংসার।",
+            "Someday, we won't have to wait for free time between classes just to hear each other's voice. Until that morning finally comes, keep this promise safe inside your heart, Lokkhi: Kabid is always, unconditionally for you—and I am coming home to you."
+          ]
+        }
+      ],
+
+      wishCard: {
+        opening: "Happy Birthday, my Lokkhi.",
+        fullParagraphs: [
+          "Today is all about you, your smile, and wishing you the gentlest, happiest year ahead. No matter how busy or tiring life gets, I hope you always remember how strong, kind, and truly special you are. Take a deep breath today, let go of every worry for a little while, and just enjoy being celebrated.",
+          "No matter the distance, I’m always quietly in your corner, cheering for your happiness and peace. I love you so much, my Lokkhi—today and always💝."
+        ],
+        signature: "— Kabid Fahim"
+      }
+    };
+
+    /* =========================================================================
+     * TOAST NOTIFICATION HELPER (Replaces alert/confirm)
+     * ========================================================================= */
+    let toastTimer = null;
+    function showToast(message, duration = 3400) {
+      const box = document.getElementById("toast-box");
+      const textEl = document.getElementById("toast-text");
+      if (!box || !textEl) return;
+
+      textEl.textContent = message;
+      box.classList.remove("opacity-0", "translate-y-4");
+      box.classList.add("opacity-100", "translate-y-0");
+
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        box.classList.remove("opacity-100", "translate-y-0");
+        box.classList.add("opacity-0", "translate-y-4");
+      }, duration);
+    }
+
+    /* =========================================================================
+     * BESPOKE STARLIGHT FALLBACK ARTWORK FOR EACH OF THE 5 MOMENTS
+     * ========================================================================= */
+    function getMomentFallbackSVG(momentId) {
+      const numLabel = String(momentId).padStart(2, "0");
+      const bgGradId = `artBg-${momentId}`;
+      const goldGradId = `artGold-${momentId}`;
+      const motifs = {
+        1: `
+          <circle cx="150" cy="145" r="56" fill="rgba(246,211,123,0.08)" />
+          <path d="M162 102C136 106 116 128 116 155C116 184 140 208 169 208C185 208 199 201 209 190C202 193 194 194 185 193C158 191 137 167 139 140C140 125 149 111 162 102Z" fill="url(#${goldGradId})" />
+          <path d="M186 112L190 123L201 127L190 131L186 142L182 131L171 127L182 123L186 112Z" fill="#fef08a" />
+        `,
+        2: `
+          <path d="M55 215 Q150 115 245 215" fill="none" stroke="url(#${goldGradId})" stroke-width="1.6" stroke-dasharray="4 4" opacity="0.85" />
+          <circle cx="78" cy="185" r="6" fill="#fef08a" />
+          <circle cx="222" cy="185" r="6" fill="#f6d37b" />
+          <circle cx="150" cy="112" r="22" fill="url(#${goldGradId})" opacity="0.9" />
+          <text x="78" y="210" text-anchor="middle" fill="#cbd5e1" font-size="10" font-family="Plus Jakarta Sans, sans-serif">BD</text>
+          <text x="222" y="210" text-anchor="middle" fill="#cbd5e1" font-size="10" font-family="Plus Jakarta Sans, sans-serif">CN</text>
+        `,
+        3: `
+          <circle cx="150" cy="150" r="62" fill="rgba(254,240,138,0.08)" />
+          <path d="M150 96L161 135L200 146L161 157L150 196L139 157L100 146L139 135L150 96Z" fill="url(#${goldGradId})" />
+          <circle cx="112" cy="108" r="3" fill="#fef9c3" />
+          <circle cx="192" cy="114" r="2.5" fill="#f6d37b" />
+          <circle cx="188" cy="186" r="3" fill="#fef08a" />
+        `,
+        4: `
+          <path d="M150 202C150 202 92 166 92 126C92 108 106 94 123 94C134 94 144 100 150 109C156 100 166 94 177 94C194 94 208 108 208 126C208 166 150 202 150 202Z" fill="none" stroke="url(#${goldGradId})" stroke-width="2.4" />
+          <path d="M150 186C150 186 108 159 108 130C108 118 117 109 128 109C136 109 144 114 150 121C156 114 164 109 172 109C183 109 192 118 192 130C192 159 150 186 150 186Z" fill="rgba(246,211,123,0.16)" />
+        `,
+        5: `
+          <rect x="122" y="102" width="56" height="76" rx="22" fill="rgba(246,211,123,0.16)" stroke="url(#${goldGradId})" stroke-width="2" />
+          <line x1="150" y1="178" x2="150" y2="206" stroke="#f6d37b" stroke-width="1.5" opacity="0.7" />
+          <circle cx="150" cy="142" r="14" fill="#fef08a" opacity="0.85" />
+          <circle cx="104" cy="126" r="2.5" fill="#fef9c3" />
+          <circle cx="198" cy="134" r="2.5" fill="#f6d37b" />
+        `
+      };
+
+      return `
+        <svg viewBox="0 0 300 375" class="w-full h-full block" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="${bgGradId}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#0b132b" />
+              <stop offset="55%" stop-color="#121c38" />
+              <stop offset="100%" stop-color="#050a18" />
+            </linearGradient>
+            <linearGradient id="${goldGradId}" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#fef9c3" />
+              <stop offset="50%" stop-color="#f6d37b" />
+              <stop offset="100%" stop-color="#c89b3c" />
+            </linearGradient>
+          </defs>
+          <rect width="300" height="375" fill="url(#${bgGradId})" />
+          <rect x="14" y="14" width="272" height="347" rx="16" fill="none" stroke="rgba(246,211,123,0.28)" stroke-width="1.2" />
+          <circle cx="48" cy="54" r="1.8" fill="#fef9c3" opacity="0.8" />
+          <circle cx="246" cy="68" r="2.2" fill="#f6d37b" opacity="0.8" />
+          <circle cx="64" cy="268" r="1.6" fill="#fef08a" opacity="0.7" />
+          <circle cx="238" cy="256" r="2" fill="#fef9c3" opacity="0.75" />
+          ${motifs[momentId] || motifs[1]}
+          <text x="150" y="294" text-anchor="middle" fill="#f6d37b" font-family="'Cormorant Garamond', Georgia, serif" font-style="italic" font-size="18" letter-spacing="1">
+            Moment ${numLabel} • Starlight
+          </text>
+        </svg>
+      `;
+    }
+
+    /* =========================================================================
+     * BUILT-IN WEB AUDIO MUSIC BOX MELODY & CHIME ENGINE
+     * ========================================================================= */
+    const MusicBox = (function () {
+      let ctx = null;
+      let isPlaying = false;
+      let loopTimer = null;
+      let noteStep = 0;
+
+      // Gentle, dreamy music-box melody notes (Hz)
+      const melody = [
+        523.25, 659.25, 783.99, 987.77, 1046.50, 987.77, 783.99, 659.25,
+        587.33, 739.99, 880.00, 1174.66, 1046.50, 880.00, 739.99, 587.33,
+        493.88, 659.25, 783.99, 987.77, 880.00, 783.99, 659.25, 523.25,
+        587.33, 659.25, 783.99, 659.25, 523.25, 0, 523.25, 0
+      ];
+
+      function ensureContext() {
+        if (!ctx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) ctx = new AudioCtx();
+        }
+        if (ctx && ctx.state === "suspended") {
+          ctx.resume().catch(() => {});
+        }
+      }
+
+      function pluckBellNote(freq, duration = 1.35, volume = 0.045) {
+        if (!ctx || !freq) return;
+        try {
+          const now = ctx.currentTime;
+          const osc = ctx.createOscillator();
+          const overtone = ctx.createOscillator();
+          const gain = ctx.createGain();
+
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(freq, now);
+
+          overtone.type = "triangle";
+          overtone.frequency.setValueAtTime(freq * 2, now);
+
+          const overtoneGain = ctx.createGain();
+          overtoneGain.gain.setValueAtTime(0.18, now);
+
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(volume, now + 0.025);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+          osc.connect(gain);
+          overtone.connect(overtoneGain);
+          overtoneGain.connect(gain);
+          gain.connect(ctx.destination);
+
+          osc.start(now);
+          overtone.start(now);
+          osc.stop(now + duration + 0.05);
+          overtone.stop(now + duration + 0.05);
+        } catch (e) {}
+      }
+
+      function updateUI() {
+        const iconEl = document.getElementById("audio-icon");
+        const labelEl = document.getElementById("audio-label");
+        if (iconEl) iconEl.textContent = isPlaying ? "🎵" : "🔇";
+        if (labelEl) labelEl.textContent = isPlaying ? "Playing" : "Muted";
+      }
+
+      function start() {
+        try {
+          ensureContext();
+          if (isPlaying) return;
+          isPlaying = true;
+          updateUI();
+
+          if (loopTimer) clearInterval(loopTimer);
+          loopTimer = setInterval(() => {
+            if (!isPlaying) return;
+            const freq = melody[noteStep % melody.length];
+            if (freq > 0) pluckBellNote(freq, 1.4, 0.042);
+            noteStep++;
+          }, 520);
+        } catch (e) {}
+      }
+
+      function stop() {
+        isPlaying = false;
+        if (loopTimer) {
+          clearInterval(loopTimer);
+          loopTimer = null;
+        }
+        updateUI();
+      }
+
+      function toggle() {
+        if (isPlaying) {
+          stop();
+          showToast("Music box paused 🔇");
+        } else {
+          start();
+          showToast("Music box playing 🎵");
+        }
+      }
+
+      function playChimeBurst() {
+        try {
+          ensureContext();
+          const notes = [523.25, 659.25, 783.99, 1046.50, 1318.51];
+          notes.forEach((freq, idx) => {
+            setTimeout(() => pluckBellNote(freq, 1.2, 0.055), idx * 95);
+          });
+        } catch (e) {}
+      }
+
+      return { start, stop, toggle, playChimeBurst };
+    })();
+
+    /* =========================================================================
+     * INTERACTIVE SPARKLE, CONFETTI & FLOATING HEARTS PARTICLE ENGINE
+     * ========================================================================= */
+    const Effects = (function () {
+      const canvas = document.getElementById("sparkle-canvas");
+      const ctx = canvas ? canvas.getContext("2d") : null;
+      const particles = [];
+      let rafRunning = false;
+
+      function resize() {
+        if (!canvas) return;
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+      }
+      window.addEventListener("resize", resize);
+      resize();
+
+      function loop() {
+        if (!ctx || !canvas) return;
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        for (let i = particles.length - 1; i >= 0; i--) {
+          const p = particles[i];
+          p.x += p.vx;
+          p.y += p.vy;
+          p.vy += p.gravity;
+          p.rotation += p.vRot;
+          p.alpha -= p.decay;
+
+          if (p.alpha <= 0) {
+            particles.splice(i, 1);
+            continue;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = Math.max(0, p.alpha);
+          ctx.translate(p.x, p.y);
+          ctx.rotate(p.rotation);
+
+          if (p.kind === "heart") {
+            ctx.font = `${p.size}px serif`;
+            ctx.textAlign = "center";
+            ctx.textBaseline = "middle";
+            ctx.fillText(p.emoji, 0, 0);
+          } else if (p.kind === "confetti") {
+            ctx.fillStyle = p.color;
+            ctx.fillRect(-p.size / 2, -p.size / 4, p.size, p.size / 2);
+          } else {
+            // 4-point star sparkle
+            ctx.fillStyle = p.color;
+            ctx.beginPath();
+            const r = p.size;
+            ctx.moveTo(0, -r);
+            ctx.lineTo(r * 0.28, -r * 0.28);
+            ctx.lineTo(r, 0);
+            ctx.lineTo(r * 0.28, r * 0.28);
+            ctx.lineTo(0, r);
+            ctx.lineTo(-r * 0.28, r * 0.28);
+            ctx.lineTo(-r, 0);
+            ctx.lineTo(-r * 0.28, -r * 0.28);
+            ctx.closePath();
+            ctx.fill();
+          }
+          ctx.restore();
+        }
+
+        if (particles.length > 0) {
+          requestAnimationFrame(loop);
+        } else {
+          rafRunning = false;
+        }
+      }
+
+      function ensureLoop() {
+        if (!rafRunning && ctx) {
+          rafRunning = true;
+          requestAnimationFrame(loop);
+        }
+      }
+
+      function sparkleBurst(x, y, count = 20) {
+        const colors = ["#fef9c3", "#fef08a", "#f6d37b", "#ffffff"];
+        for (let i = 0; i < count; i++) {
+          const angle = (Math.PI * 2 * i) / count + (Math.random() - 0.5) * 0.4;
+          const speed = 1.4 + Math.random() * 4.2;
+          particles.push({
+            kind: "sparkle",
+            x,
+            y,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            gravity: 0.03,
+            size: 4 + Math.random() * 6,
+            color: colors[i % colors.length],
+            alpha: 1,
+            decay: 0.018 + Math.random() * 0.012,
+            rotation: Math.random() * Math.PI,
+            vRot: (Math.random() - 0.5) * 0.1
+          });
+        }
+        ensureLoop();
+      }
+
+      function confettiShower(count = 60) {
+        const colors = ["#f6d37b", "#fef08a", "#c89b3c", "#f8fafc", "#f9a8d4", "#c4b5fd"];
+        const w = window.innerWidth;
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            kind: "confetti",
+            x: Math.random() * w,
+            y: -20 - Math.random() * 140,
+            vx: (Math.random() - 0.5) * 2.4,
+            vy: 2.2 + Math.random() * 3.4,
+            gravity: 0.04,
+            size: 7 + Math.random() * 7,
+            color: colors[i % colors.length],
+            alpha: 1,
+            decay: 0.005 + Math.random() * 0.004,
+            rotation: Math.random() * Math.PI * 2,
+            vRot: (Math.random() - 0.5) * 0.16
+          });
+        }
+        ensureLoop();
+      }
+
+      function floatingHeartsShower(count = 20) {
+        const emojis = ["💛", "💙", "💜", "✨", "💝"];
+        const w = window.innerWidth;
+        const h = window.innerHeight;
+        for (let i = 0; i < count; i++) {
+          particles.push({
+            kind: "heart",
+            x: w * 0.12 + Math.random() * w * 0.76,
+            y: h - 30 - Math.random() * 90,
+            vx: (Math.random() - 0.5) * 1.6,
+            vy: -1.8 - Math.random() * 2.4,
+            gravity: -0.012,
+            size: 18 + Math.random() * 12,
+            emoji: emojis[i % emojis.length],
+            alpha: 1,
+            decay: 0.007 + Math.random() * 0.005,
+            rotation: (Math.random() - 0.5) * 0.3,
+            vRot: (Math.random() - 0.5) * 0.02
+          });
+        }
+        ensureLoop();
+      }
+
+      return { sparkleBurst, confettiShower, floatingHeartsShower };
+    })();
+
+    /* =========================================================================
+     * AMBIENT TWINKLING STARLIGHT & RISING LANTERNS SKY CANVAS
+     * ========================================================================= */
+    function initStarlightSky() {
+      const canvas = document.getElementById("starlight-canvas");
+      if (!canvas) return;
+      const ctx = canvas.getContext("2d");
+      if (!ctx) return;
+
+      let w = (canvas.width = window.innerWidth);
+      let h = (canvas.height = window.innerHeight);
+
+      window.addEventListener("resize", () => {
+        w = canvas.width = window.innerWidth;
+        h = canvas.height = window.innerHeight;
+      });
+
+      const stars = Array.from({ length: 110 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        r: 0.6 + Math.random() * 1.7,
+        phase: Math.random() * Math.PI * 2,
+        speed: 0.015 + Math.random() * 0.025,
+        gold: Math.random() > 0.35
+      }));
+
+      const lanterns = Array.from({ length: 10 }, () => ({
+        x: Math.random() * w,
+        y: Math.random() * h,
+        vy: 0.22 + Math.random() * 0.28,
+        swayPhase: Math.random() * Math.PI * 2,
+        scale: 0.65 + Math.random() * 0.55
+      }));
+
+      let shootingStar = null;
+
+      function drawRoundedRectPath(context, x, y, width, height, radius) {
+        const r = Math.min(radius, width / 2, height / 2);
+        context.beginPath();
+        context.moveTo(x + r, y);
+        context.arcTo(x + width, y, x + width, y + height, r);
+        context.arcTo(x + width, y + height, x, y + height, r);
+        context.arcTo(x, y + height, x, y, r);
+        context.arcTo(x, y, x + width, y, r);
+        context.closePath();
+      }
+
+      function animateSky() {
+        try {
+          ctx.clearRect(0, 0, w, h);
+
+          // Twinkling Stars
+          for (const s of stars) {
+            s.phase += s.speed;
+            const alpha = 0.25 + 0.65 * ((Math.sin(s.phase) + 1) / 2);
+            ctx.fillStyle = s.gold
+              ? `rgba(246, 211, 123, ${alpha})`
+              : `rgba(248, 250, 252, ${alpha * 0.85})`;
+            ctx.beginPath();
+            ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // Occasional Shooting Star
+          if (!shootingStar && Math.random() < 0.004) {
+            shootingStar = {
+              x: Math.random() * w * 0.8,
+              y: Math.random() * h * 0.35,
+              vx: 6 + Math.random() * 4,
+              vy: 2.5 + Math.random() * 2,
+              life: 1
+            };
+          }
+          if (shootingStar) {
+            const grad = ctx.createLinearGradient(
+              shootingStar.x,
+              shootingStar.y,
+              shootingStar.x - shootingStar.vx * 12,
+              shootingStar.y - shootingStar.vy * 12
+            );
+            grad.addColorStop(0, `rgba(254, 249, 195, ${shootingStar.life})`);
+            grad.addColorStop(1, "rgba(246, 211, 123, 0)");
+            ctx.strokeStyle = grad;
+            ctx.lineWidth = 1.6;
+            ctx.beginPath();
+            ctx.moveTo(shootingStar.x, shootingStar.y);
+            ctx.lineTo(
+              shootingStar.x - shootingStar.vx * 12,
+              shootingStar.y - shootingStar.vy * 12
+            );
+            ctx.stroke();
+
+            shootingStar.x += shootingStar.vx;
+            shootingStar.y += shootingStar.vy;
+            shootingStar.life -= 0.025;
+            if (shootingStar.life <= 0) shootingStar = null;
+          }
+
+          // Soft Rising Sky Lanterns
+          for (const l of lanterns) {
+            l.y -= l.vy;
+            l.swayPhase += 0.012;
+            const lx = l.x + Math.sin(l.swayPhase) * 14;
+            if (l.y < -40) {
+              l.y = h + 40;
+              l.x = Math.random() * w;
+            }
+
+            ctx.save();
+            ctx.translate(lx, l.y);
+            ctx.scale(l.scale, l.scale);
+            const glow = ctx.createRadialGradient(0, 0, 2, 0, 0, 22);
+            glow.addColorStop(0, "rgba(254, 240, 138, 0.28)");
+            glow.addColorStop(1, "rgba(246, 211, 123, 0)");
+            ctx.fillStyle = glow;
+            ctx.beginPath();
+            ctx.arc(0, 0, 22, 0, Math.PI * 2);
+            ctx.fill();
+
+            ctx.fillStyle = "rgba(246, 211, 123, 0.26)";
+            ctx.strokeStyle = "rgba(254, 240, 138, 0.45)";
+            ctx.lineWidth = 1;
+            drawRoundedRectPath(ctx, -6, -9, 12, 16, 4);
+            ctx.fill();
+            ctx.stroke();
+            ctx.restore();
+          }
+        } catch (err) {}
+
+        requestAnimationFrame(animateSky);
+      }
+
+      animateSky();
+    }
+
+    if (document.readyState === "complete") {
+      initStarlightSky();
+    } else {
+      window.addEventListener("load", initStarlightSky);
+    }
+
+    /* =========================================================================
+     * LIVE DUAL-TIMEZONE CLOCKS & 3-STATE BIRTHDAY TIMER (BD UTC+6 & CN UTC+8)
+     * ========================================================================= */
+    (function initDualTimezoneClocks() {
+      const bdTargetMs = new Date(SURPRISE_CONFIG.bdTargetISO).getTime();
+      const cnTargetMs = new Date(SURPRISE_CONFIG.cnTargetISO).getTime();
+      let wasBeforeBdMidnight = Date.now() < bdTargetMs;
+
+      const MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+      const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+      function pad2(n) {
+        return String(Math.max(0, Math.floor(n))).padStart(2, "0");
+      }
+
+      function getZonedParts(nowMs, offsetHours) {
+        const shifted = new Date(nowMs + offsetHours * 3600000);
+        const dayName = DAYS[shifted.getUTCDay()];
+        const monthName = MONTHS[shifted.getUTCMonth()];
+        const dateNum = shifted.getUTCDate();
+        const yearNum = shifted.getUTCFullYear();
+        let h = shifted.getUTCHours();
+        const m = shifted.getUTCMinutes();
+        const s = shifted.getUTCSeconds();
+        const ampm = h >= 12 ? "PM" : "AM";
+        const h12 = h % 12 === 0 ? 12 : h % 12;
+        return {
+          dateStr: `${dayName}, ${monthName} ${dateNum}, ${yearNum}`,
+          timeStr: `${pad2(h12)}:${pad2(m)}:${pad2(s)} ${ampm}`,
+          shortTimeStr: `${pad2(h12)}:${pad2(m)} ${ampm}`
+        };
+      }
+
+      function splitDuration(ms) {
+        const safeMs = Math.max(0, ms);
+        const totalSec = Math.floor(safeMs / 1000);
+        const d = Math.floor(totalSec / 86400);
+        const h = Math.floor((totalSec % 86400) / 3600);
+        const m = Math.floor((totalSec % 3600) / 60);
+        const s = totalSec % 60;
+        return {
+          d: pad2(d),
+          h: pad2(h),
+          m: pad2(m),
+          s: pad2(s),
+          compact: d > 0 ? `${pad2(d)}d ${pad2(h)}h ${pad2(m)}m` : `${pad2(h)}h ${pad2(m)}m ${pad2(s)}s`
+        };
+      }
+
+      function setTxt(id, val) {
+        const el = document.getElementById(id);
+        if (el) el.textContent = val;
+      }
+
+      function setBoxes(prefix, parts) {
+        setTxt(`${prefix}-days`, parts.d);
+        setTxt(`${prefix}-hours`, parts.h);
+        setTxt(`${prefix}-mins`, parts.m);
+        setTxt(`${prefix}-secs`, parts.s);
+      }
+
+      function tick() {
+        const nowMs = Date.now();
+        const bdNow = getZonedParts(nowMs, 6);
+        const cnNow = getZonedParts(nowMs, 8);
+        const isBirthdayLive = nowMs >= bdTargetMs;
+
+        // Live Clocks & Dates
+        setTxt("bd-date-display", bdNow.dateStr);
+        setTxt("clock-dhaka", bdNow.timeStr);
+        setTxt("cn-date-display", cnNow.dateStr);
+        setTxt("clock-beijing", cnNow.timeStr);
+
+        setTxt("pill-bd-time", bdNow.shortTimeStr);
+        setTxt("pill-cn-time", cnNow.shortTimeStr);
+
+        if (isBirthdayLive) {
+          // STATE 3: 12:00:00 AM BD (2:00:00 AM CN) HAS ARRIVED — LIVE COUNT-UP ON BOTH CARDS
+          const elapsed = splitDuration(nowMs - bdTargetMs);
+
+          setTxt("bd-timer-label", "CELEBRATING FAHIMA'S BIRTHDAY FOR:");
+          setBoxes("bd", elapsed);
+          setTxt("bd-status-badge", "🎂 Happy Birthday, Fahima Asha! Celebrating live in Dhaka ✨");
+
+          setTxt("cn-timer-label", "CELEBRATING FAHIMA'S BIRTHDAY FOR:");
+          setBoxes("cn", elapsed);
+          setTxt("cn-status-badge", "💛 Celebrating her birthday together across the miles (2h ahead in China) ✨");
+
+          setTxt("pill-bd-rem", `🎂 Celebrating ${elapsed.compact}`);
+          setTxt("pill-cn-rem", `💛 Celebrating ${elapsed.compact}`);
+
+          if (wasBeforeBdMidnight) {
+            wasBeforeBdMidnight = false;
+            Effects.confettiShower(85);
+            Effects.floatingHeartsShower(22);
+            MusicBox.playChimeBurst();
+            showToast("12:00 AM in Dhaka! Happy Birthday, my Lokkhi! 🎂✨");
+          }
+        } else if (nowMs >= cnTargetMs) {
+          // STATE 2: 2-HOUR BRIDGE WINDOW (12:00 AM – 1:59 AM DEC 11 CN / 10:00 PM – 11:59 PM DEC 10 BD)
+          const toHerMidnight = splitDuration(bdTargetMs - nowMs);
+
+          setTxt("bd-timer-label", "FINAL COUNTDOWN TO HER MIDNIGHT (12:00 AM BD):");
+          setBoxes("bd", toHerMidnight);
+          setTxt("bd-status-badge", "Almost midnight in Dhaka — less than 2 hours left! ✨");
+
+          setTxt("cn-timer-label", "DEC 11 HERE • COUNTING TO HER MIDNIGHT (2:00 AM CN):");
+          setBoxes("cn", toHerMidnight);
+          setTxt("cn-status-badge", "Dec 11 has arrived in China — counting down to 2:00 AM CN (12:00 AM BD) 💛");
+
+          setTxt("pill-bd-rem", `${toHerMidnight.compact} left`);
+          setTxt("pill-cn-rem", `${toHerMidnight.compact} to reveal`);
+        } else {
+          // STATE 1: BEFORE CHINA MIDNIGHT
+          const bdRem = splitDuration(bdTargetMs - nowMs);
+          const cnRem = splitDuration(cnTargetMs - nowMs);
+
+          setTxt("bd-timer-label", "TIME REMAINING UNTIL HER MIDNIGHT (12:00 AM BD):");
+          setBoxes("bd", bdRem);
+          setTxt("bd-status-badge", "Waiting for 12:00 AM BD (2:00 AM China)");
+
+          setTxt("cn-timer-label", "TIME REMAINING UNTIL DEC 11 IN CHINA (12:00 AM CN):");
+          setBoxes("cn", cnRem);
+          setTxt("cn-status-badge", "China reaches Dec 11 two hours ahead of Dhaka ✨");
+
+          setTxt("pill-bd-rem", `${bdRem.compact} left`);
+          setTxt("pill-cn-rem", `${cnRem.compact} left`);
+        }
+
+        const lockBox = document.getElementById("midnight-lock-box");
+        const openBtn = document.getElementById("open-surprise-btn");
+        if (!SURPRISE_CONFIG.allowPreviewBeforeMidnight && !isBirthdayLive) {
+          if (lockBox) lockBox.classList.remove("hidden");
+          if (openBtn) {
+            openBtn.disabled = true;
+            openBtn.classList.add("opacity-50", "cursor-not-allowed");
+          }
+        } else {
+          if (lockBox) lockBox.classList.add("hidden");
+          if (openBtn) {
+            openBtn.disabled = false;
+            openBtn.classList.remove("opacity-50", "cursor-not-allowed");
+          }
+        }
+      }
+
+      tick();
+      setInterval(tick, 1000);
+    })();
+
+    /* =========================================================================
+     * PASSWORD GATE & WAX-SEAL ENVELOPE OPENING
+     * ========================================================================= */
+    (function initPasswordGate() {
+      const form = document.getElementById("password-gate-form");
+      const input = document.getElementById("surprise-password-input");
+      const toggleBtn = document.getElementById("toggle-password-visibility");
+      const errorMsg = document.getElementById("password-error-msg");
+      const overlay = document.getElementById("opening-overlay");
+      const mainExp = document.getElementById("main-experience");
+      const audioBtn = document.getElementById("audio-toggle-btn");
+
+      if (audioBtn) {
+        audioBtn.addEventListener("click", () => MusicBox.toggle());
+      }
+
+      if (toggleBtn && input) {
+        toggleBtn.addEventListener("click", () => {
+          const isPwd = input.type === "password";
+          input.type = isPwd ? "text" : "password";
+          toggleBtn.textContent = isPwd ? "🙈" : "👁️";
+        });
+      }
+
+      if (input && errorMsg) {
+        input.addEventListener("input", () => {
+          errorMsg.classList.add("hidden");
+        });
+      }
+
+      if (form && input) {
+        const normalizeSecret = (val) =>
+          String(val || "")
+            .replace(/\uFE0F/g, "")
+            .replace(/\s+/g, " ")
+            .trim();
+
+        form.addEventListener("submit", (e) => {
+          e.preventDefault();
+          const entered = normalizeSecret(input.value);
+          const expected = normalizeSecret(SURPRISE_CONFIG.entryPassword);
+
+          if (entered !== expected) {
+            if (errorMsg) errorMsg.classList.remove("hidden");
+            form.classList.remove("animate-shake");
+            void form.offsetWidth;
+            form.classList.add("animate-shake");
+            showToast("Please enter the exact secret password ✨");
+            return;
+          }
+
+          if (errorMsg) errorMsg.classList.add("hidden");
+
+          // Start music box and celebratory starlight burst
+          MusicBox.start();
+          const rect = form.getBoundingClientRect();
+          Effects.sparkleBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 34);
+          Effects.confettiShower(75);
+          Effects.floatingHeartsShower(20);
+
+          if (overlay) {
+            overlay.classList.add("opacity-0", "pointer-events-none", "scale-105");
+            setTimeout(() => {
+              overlay.style.display = "none";
+            }, 1000);
+          }
+
+          if (mainExp) {
+            mainExp.classList.remove("opacity-0", "pointer-events-none");
+            mainExp.classList.add("opacity-100");
+          }
+
+          showToast("Welcome, my Lokkhi ✨ Happy Birthday!");
+        });
+      }
+    })();
+
+    /* =========================================================================
+     * 5 STARLIGHT MOMENTS (Inline Expanding Headline Boxes — Click Only)
+     * ========================================================================= */
+    (function initMoments() {
+      const grid = document.getElementById("moment-cards-grid");
+      const counterEl = document.getElementById("stars-lit-counter");
+      const photoInput = document.getElementById("moment-photo-input");
+      if (!grid) return;
+
+      let activeMomentId = null;
+      let pendingPhotoMomentId = null;
+      const openedMoments = new Set();
+      const customPhotos = {};
+
+      function updateCounter() {
+        if (counterEl) {
+          counterEl.textContent = `${openedMoments.size} of ${SURPRISE_CONFIG.moments.length} Moments Opened`;
+        }
+      }
+
+      if (photoInput) {
+        photoInput.addEventListener("change", (e) => {
+          const file = e.target.files && e.target.files[0];
+          if (!file || pendingPhotoMomentId == null) return;
+          const reader = new FileReader();
+          reader.onload = (ev) => {
+            customPhotos[pendingPhotoMomentId] = ev.target.result;
+            renderMoments();
+            showToast("Moment photo updated ✨");
+          };
+          reader.readAsDataURL(file);
+          photoInput.value = "";
+        });
+      }
+
+      function attachImageWithFallback(container, moment) {
+        container.innerHTML = getMomentFallbackSVG(moment.id);
+
+        const customSrc = customPhotos[moment.id];
+        const candidates = customSrc
+          ? [customSrc]
+          : [moment.photoPath, moment.fallbackPhotoPath].filter(Boolean);
+
+        if (candidates.length === 0) return;
+
+        let idx = 0;
+        const img = document.createElement("img");
+        img.alt = moment.title;
+        img.className = "w-full h-full object-cover block";
+        img.style.objectPosition = moment.objectPosition || "center center";
+
+        img.onload = () => {
+          container.innerHTML = "";
+          container.appendChild(img);
+        };
+
+        img.onerror = () => {
+          idx++;
+          if (idx < candidates.length) {
+            img.src = candidates[idx];
+          }
+        };
+
+        img.src = candidates[0];
+      }
+
+      function renderMoments() {
+        grid.innerHTML = "";
+
+        SURPRISE_CONFIG.moments.forEach((moment, index) => {
+          const isOpen = activeMomentId === moment.id;
+          const isOpenedBefore = openedMoments.has(moment.id);
+          const numStr = String(moment.id).padStart(2, "0");
+          const isLastFullWidth = index === SURPRISE_CONFIG.moments.length - 1;
+
+          const card = document.createElement("article");
+          card.className = `moment-tile rounded-3xl p-5 sm:p-6 cursor-pointer relative overflow-hidden ${
+            isOpen ? "active md:col-span-2" : isLastFullWidth ? "md:col-span-2" : ""
+          }`;
+
+          // Header row inside each Moment Headline Box
+          const header = document.createElement("div");
+          header.className = "flex items-start justify-between gap-3";
+          header.innerHTML = `
+            <div class="space-y-1.5">
+              <div class="flex items-center gap-2">
+                <span class="text-[11px] uppercase tracking-[0.24em] text-starlight-300 font-medium">
+                  MOMENT ${numStr}
+                </span>
+                ${
+                  isOpen
+                    ? '<span class="px-2 py-0.5 rounded-full bg-starlight-300/15 border border-starlight-300/40 text-[10px] text-starlight-200">Reading</span>'
+                    : isOpenedBefore
+                    ? '<span class="px-2 py-0.5 rounded-full bg-starlight-300/10 text-[10px] text-starlight-300/80">Opened ✦</span>'
+                    : ""
+                }
+              </div>
+              <h3 class="font-display text-2xl sm:text-3xl font-semibold text-slate-50 leading-snug">
+                ${moment.title}
+              </h3>
+              <p class="font-bangla text-sm sm:text-base text-starlight-200/85">
+                ${moment.captionBangla}
+              </p>
+            </div>
+            <span class="text-starlight-300 text-lg shrink-0 transition-transform duration-500 ${
+              isOpen ? "rotate-45 text-starlight-100" : ""
+            }">✦</span>
+          `;
+
+          card.appendChild(header);
+
+          // Expanded Content Inside the Moment Headline Box (Approximate Balanced Proportions)
+          if (isOpen) {
+            const bodyWrap = document.createElement("div");
+            bodyWrap.className =
+              "mt-5 pt-5 border-t border-starlight-300/20 grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6 items-start cursor-default";
+            bodyWrap.addEventListener("click", (ev) => ev.stopPropagation());
+
+            // Left Column: Balanced Photo Frame
+            const leftCol = document.createElement("div");
+            leftCol.className = "md:col-span-5 flex flex-col items-center space-y-2.5";
+
+            const photoBox = document.createElement("div");
+            photoBox.className =
+              "w-full max-w-[225px] sm:max-w-[245px] aspect-[4/5] rounded-2xl overflow-hidden border border-starlight-300/40 bg-midnight-950 shadow-xl";
+            attachImageWithFallback(photoBox, moment);
+            leftCol.appendChild(photoBox);
+
+            const captionSmall = document.createElement("p");
+            captionSmall.className = "text-[11px] italic text-slate-300/80 text-center max-w-[240px]";
+            captionSmall.textContent = moment.captionTranslation || "";
+            leftCol.appendChild(captionSmall);
+
+            if (SURPRISE_CONFIG.showPhotoPickerButton && photoInput) {
+              const changePhotoBtn = document.createElement("button");
+              changePhotoBtn.type = "button";
+              changePhotoBtn.className =
+                "gold-outline-btn rounded-full px-3.5 py-1 text-[11px] font-medium cursor-pointer";
+              changePhotoBtn.textContent = "📷 Choose Photo";
+              changePhotoBtn.addEventListener("click", () => {
+                pendingPhotoMomentId = moment.id;
+                photoInput.click();
+              });
+              leftCol.appendChild(changePhotoBtn);
+            }
+
+            // Right Column: Approximate-Sized Comfortable Reading Box
+            const rightCol = document.createElement("div");
+            rightCol.className = "md:col-span-7 flex flex-col justify-between space-y-4";
+
+            const scrollText = document.createElement("div");
+            scrollText.className =
+              "max-h-[320px] sm:max-h-[340px] overflow-y-auto pr-2 space-y-3.5 text-[14.5px] sm:text-[15.5px] leading-[1.85] text-slate-100/95 font-light";
+
+            moment.paragraphs.forEach((pText, pIdx) => {
+              const p = document.createElement("p");
+              p.className = "para-stagger font-banglaSans";
+              p.style.animationDelay = `${pIdx * 140}ms`;
+              p.textContent = pText;
+              scrollText.appendChild(p);
+            });
+
+            rightCol.appendChild(scrollText);
+
+            // Footer Actions Inside Expanded Moment
+            const footerActions = document.createElement("div");
+            footerActions.className =
+              "pt-3 border-t border-starlight-300/15 flex flex-wrap items-center justify-between gap-2";
+
+            const closeBtn = document.createElement("button");
+            closeBtn.type = "button";
+            closeBtn.className =
+              "gold-outline-btn rounded-full px-4 py-1.5 text-xs font-medium cursor-pointer";
+            closeBtn.textContent = "Close Moment ✕";
+            closeBtn.addEventListener("click", () => {
+              activeMomentId = null;
+              renderMoments();
+            });
+            footerActions.appendChild(closeBtn);
+
+            if (index < SURPRISE_CONFIG.moments.length - 1) {
+              const nextMoment = SURPRISE_CONFIG.moments[index + 1];
+              const nextBtn = document.createElement("button");
+              nextBtn.type = "button";
+              nextBtn.className =
+                "gold-btn rounded-full px-4 py-1.5 text-xs font-semibold cursor-pointer";
+              nextBtn.textContent = `Next: Moment ${String(nextMoment.id).padStart(2, "0")} →`;
+              nextBtn.addEventListener("click", (ev) => {
+                activeMomentId = nextMoment.id;
+                openedMoments.add(nextMoment.id);
+                updateCounter();
+                Effects.sparkleBurst(ev.clientX || window.innerWidth / 2, ev.clientY || window.innerHeight / 2, 18);
+                renderMoments();
+              });
+              footerActions.appendChild(nextBtn);
+            } else {
+              const toCakeBtn = document.createElement("a");
+              toCakeBtn.href = "#cake-section";
+              toCakeBtn.className =
+                "gold-btn rounded-full px-4 py-1.5 text-xs font-semibold inline-block";
+              toCakeBtn.textContent = "Make a Birthday Wish 🎂";
+              footerActions.appendChild(toCakeBtn);
+            }
+
+            rightCol.appendChild(footerActions);
+
+            bodyWrap.appendChild(leftCol);
+            bodyWrap.appendChild(rightCol);
+            card.appendChild(bodyWrap);
+          }
+
+          // Click on the Moment Headline Box toggles it open/closed
+          card.addEventListener("click", (ev) => {
+            if (activeMomentId === moment.id) {
+              activeMomentId = null;
+            } else {
+              activeMomentId = moment.id;
+              openedMoments.add(moment.id);
+              updateCounter();
+              Effects.sparkleBurst(
+                ev.clientX || window.innerWidth / 2,
+                ev.clientY || window.innerHeight / 2,
+                20
+              );
+            }
+            renderMoments();
+          });
+
+          grid.appendChild(card);
+        });
+      }
+
+      renderMoments();
+      updateCounter();
+    })();
+
+    /* =========================================================================
+     * INTERACTIVE BIRTHDAY CAKE WITH 5 NATURAL-SIZED CANDLES
+     * ========================================================================= */
+    (function initCake() {
+      const candlesGroup = document.getElementById("cake-candles-group");
+      const statusText = document.getElementById("cake-status-text");
+      const blowAllBtn = document.getElementById("blow-candles-btn");
+      const ambientGlow = document.getElementById("cake-ambient-glow");
+      if (!candlesGroup) return;
+
+      const candleXs = [124, 152, 180, 208, 236];
+      const candlesState = candleXs.map((x, idx) => ({ id: idx, x, lit: true, justBlown: false }));
+
+      function updateCakeStatus() {
+        const litCount = candlesState.filter((c) => c.lit).length;
+        if (statusText) {
+          if (litCount === 0) {
+            statusText.textContent = "All 5 wishes sent to the stars! Happy Birthday, my Lokkhi ✨🎂";
+          } else {
+            statusText.textContent = `${litCount} of 5 starlight candles glowing — tap a candle to blow it out ✨`;
+          }
+        }
+        if (ambientGlow) {
+          ambientGlow.style.opacity = litCount === 0 ? "0.15" : String(0.35 + (litCount / 5) * 0.65);
+        }
+        if (blowAllBtn) {
+          blowAllBtn.textContent = litCount === 0 ? "Relight Candles ✨" : "Blow Out All Candles 🎂";
+        }
+      }
+
+      function renderCandles() {
+        candlesGroup.innerHTML = "";
+        const svgNS = "http://www.w3.org/2000/svg";
+
+        candlesState.forEach((c) => {
+          const g = document.createElementNS(svgNS, "g");
+          g.setAttribute("transform", `translate(${c.x}, 104)`);
+          g.style.cursor = "pointer";
+
+          // Generous Invisible Touch Target for Mobile & Desktop
+          const hitArea = document.createElementNS(svgNS, "rect");
+          hitArea.setAttribute("x", "-14");
+          hitArea.setAttribute("y", "-60");
+          hitArea.setAttribute("width", "28");
+          hitArea.setAttribute("height", "66");
+          hitArea.setAttribute("fill", "transparent");
+          g.appendChild(hitArea);
+
+          // Candle Body (Natural 7px x 30px)
+          const body = document.createElementNS(svgNS, "rect");
+          body.setAttribute("x", "-3.5");
+          body.setAttribute("y", "-30");
+          body.setAttribute("width", "7");
+          body.setAttribute("height", "30");
+          body.setAttribute("rx", "2.5");
+          body.setAttribute("fill", "url(#cakeGoldGrad)");
+          body.setAttribute("stroke", "#fef9c3");
+          body.setAttribute("stroke-width", "0.6");
+          g.appendChild(body);
+
+          // Decorative Stripe
+          const stripe = document.createElementNS(svgNS, "line");
+          stripe.setAttribute("x1", "-3");
+          stripe.setAttribute("y1", "-18");
+          stripe.setAttribute("x2", "3");
+          stripe.setAttribute("y2", "-12");
+          stripe.setAttribute("stroke", "#0b132b");
+          stripe.setAttribute("stroke-width", "1.4");
+          g.appendChild(stripe);
+
+          // Wick
+          const wick = document.createElementNS(svgNS, "line");
+          wick.setAttribute("x1", "0");
+          wick.setAttribute("y1", "-30");
+          wick.setAttribute("x2", "0");
+          wick.setAttribute("y2", "-35");
+          wick.setAttribute("stroke", "#fef08a");
+          wick.setAttribute("stroke-width", "1.2");
+          g.appendChild(wick);
+
+          if (c.lit) {
+            // Soft Flame Halo
+            const halo = document.createElementNS(svgNS, "circle");
+            halo.setAttribute("cx", "0");
+            halo.setAttribute("cy", "-43");
+            halo.setAttribute("r", "14");
+            halo.setAttribute("fill", "url(#flameGlowGrad)");
+            g.appendChild(halo);
+
+            // Flickering Teardrop Flame
+            const flame = document.createElementNS(svgNS, "path");
+            flame.setAttribute(
+              "d",
+              "M0 -53 C4 -47 5.5 -42 0 -36 C-5.5 -42 -4 -47 0 -53 Z"
+            );
+            flame.setAttribute("fill", "#fef08a");
+            flame.setAttribute("class", "candle-flame");
+            flame.style.animationDelay = `${c.id * 0.22}s`;
+            g.appendChild(flame);
+
+            const innerFlame = document.createElementNS(svgNS, "path");
+            innerFlame.setAttribute(
+              "d",
+              "M0 -48 C2 -44 2.6 -41 0 -37.5 C-2.6 -41 -2 -44 0 -48 Z"
+            );
+            innerFlame.setAttribute("fill", "#ffffff");
+            g.appendChild(innerFlame);
+          } else if (c.justBlown) {
+            // Gentle Rising Smoke Puff
+            const smoke = document.createElementNS(svgNS, "circle");
+            smoke.setAttribute("cx", "0");
+            smoke.setAttribute("cy", "-40");
+            smoke.setAttribute("r", "4");
+            smoke.setAttribute("fill", "rgba(226, 232, 240, 0.55)");
+            smoke.setAttribute("class", "candle-smoke");
+            g.appendChild(smoke);
+          }
+
+          g.addEventListener("click", (ev) => {
+            if (!c.lit) return;
+            c.lit = false;
+            c.justBlown = true;
+            renderCandles();
+            updateCakeStatus();
+
+            const rect = g.getBoundingClientRect();
+            Effects.sparkleBurst(rect.left + rect.width / 2, rect.top, 14);
+
+            if (candlesState.every((item) => !item.lit)) {
+              Effects.confettiShower(80);
+              Effects.floatingHeartsShower(18);
+              MusicBox.playChimeBurst();
+              showToast("May every single wish come true, my Lokkhi! 🎂✨");
+            }
+          });
+
+          candlesGroup.appendChild(g);
+        });
+      }
+
+      if (blowAllBtn) {
+        blowAllBtn.addEventListener("click", () => {
+          const anyLit = candlesState.some((c) => c.lit);
+          if (!anyLit) {
+            candlesState.forEach((c) => {
+              c.lit = true;
+              c.justBlown = false;
+            });
+            renderCandles();
+            updateCakeStatus();
+            showToast("Starlight candles relit ✨");
+            return;
+          }
+
+          candlesState.forEach((c, idx) => {
+            if (!c.lit) return;
+            setTimeout(() => {
+              c.lit = false;
+              c.justBlown = true;
+              renderCandles();
+              updateCakeStatus();
+            }, idx * 140);
+          });
+
+          setTimeout(() => {
+            Effects.confettiShower(85);
+            Effects.floatingHeartsShower(20);
+            MusicBox.playChimeBurst();
+            showToast("Happy Birthday, Fahima Asha! Make your sweetest wish 🎂💛");
+          }, 720);
+        });
+      }
+
+      renderCandles();
+      updateCakeStatus();
+    })();
+
+    /* =========================================================================
+     * FINAL BIRTHDAY WISH CARD & HIGH-RES PNG CARD DOWNLOAD
+     * ========================================================================= */
+    (function initWishCard() {
+      const openingEl = document.getElementById("wish-opening-text");
+      const fullTextEl = document.getElementById("wish-full-text");
+      const signatureEl = document.getElementById("wish-signature");
+      const revealBtnWrap = document.getElementById("reveal-wish-btn-wrap");
+      const revealBtn = document.getElementById("reveal-wish-btn");
+      const revealPanel = document.getElementById("wish-reveal-panel");
+      const saveBtn = document.getElementById("save-wish-card-btn");
+      const hugBtn = document.getElementById("send-hug-btn");
+
+      if (openingEl) openingEl.textContent = SURPRISE_CONFIG.wishCard.opening;
+      if (signatureEl) signatureEl.textContent = SURPRISE_CONFIG.wishCard.signature;
+
+      if (fullTextEl) {
+        fullTextEl.innerHTML = "";
+        SURPRISE_CONFIG.wishCard.fullParagraphs.forEach((para) => {
+          const p = document.createElement("p");
+          p.textContent = para;
+          fullTextEl.appendChild(p);
+        });
+      }
+
+      if (revealBtn && revealPanel) {
+        revealBtn.addEventListener("click", (ev) => {
+          revealPanel.classList.add("open");
+          if (revealBtnWrap) revealBtnWrap.classList.add("hidden");
+          Effects.sparkleBurst(
+            ev.clientX || window.innerWidth / 2,
+            ev.clientY || window.innerHeight / 2,
+            26
+          );
+          MusicBox.playChimeBurst();
+        });
+      }
+
+      if (hugBtn) {
+        hugBtn.addEventListener("click", () => {
+          Effects.floatingHeartsShower(26);
+          MusicBox.playChimeBurst();
+          showToast("A warm starlight hug sent across the miles from Kabid to Lokkhi 💛");
+        });
+      }
+
+      if (saveBtn) {
+        saveBtn.addEventListener("click", () => {
+          const canvas = document.getElementById("wish-export-canvas");
+          if (!canvas) return;
+          const ctx = canvas.getContext("2d");
+          if (!ctx) return;
+
+          const W = canvas.width;
+          const H = canvas.height;
+
+          // Deep Midnight Navy Gradient Background
+          const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+          bgGrad.addColorStop(0, "#050a18");
+          bgGrad.addColorStop(0.5, "#0b132b");
+          bgGrad.addColorStop(1, "#050a18");
+          ctx.fillStyle = bgGrad;
+          ctx.fillRect(0, 0, W, H);
+
+          // Scattered Gold & Ivory Starlight Dots
+          for (let i = 0; i < 95; i++) {
+            const sx = ((i * 197) % (W - 80)) + 40;
+            const sy = ((i * 313) % (H - 80)) + 40;
+            const sr = (i % 3) + 1.2;
+            ctx.fillStyle = i % 2 === 0 ? "rgba(246,211,123,0.45)" : "rgba(254,249,195,0.35)";
+            ctx.beginPath();
+            ctx.arc(sx, sy, sr, 0, Math.PI * 2);
+            ctx.fill();
+          }
+
+          // Double Gold-Foil Border Frame
+          ctx.strokeStyle = "#f6d37b";
+          ctx.lineWidth = 4;
+          ctx.strokeRect(56, 56, W - 112, H - 112);
+
+          ctx.strokeStyle = "rgba(246, 211, 123, 0.45)";
+          ctx.lineWidth = 1.5;
+          ctx.strokeRect(76, 76, W - 152, H - 152);
+
+          // Header Sub-label & Title
+          ctx.textAlign = "center";
+          ctx.fillStyle = "#f6d37b";
+          ctx.font = "600 22px 'Plus Jakarta Sans', sans-serif";
+          ctx.fillText("✦  DECEMBER 11 • MIDNIGHT BIRTHDAY WISH  ✦", W / 2, 165);
+
+          ctx.fillStyle = "#fef9c3";
+          ctx.font = "600 66px 'Cormorant Garamond', Georgia, serif";
+          ctx.fillText("Happy Birthday, Fahima Asha", W / 2, 255);
+
+          // Gold Divider Line
+          ctx.strokeStyle = "rgba(246, 211, 123, 0.55)";
+          ctx.lineWidth = 2;
+          ctx.beginPath();
+          ctx.moveTo(W / 2 - 140, 295);
+          ctx.lineTo(W / 2 + 140, 295);
+          ctx.stroke();
+
+          // Opening Greeting
+          ctx.fillStyle = "#fef08a";
+          ctx.font = "italic 46px 'Cormorant Garamond', Georgia, serif";
+          ctx.fillText(SURPRISE_CONFIG.wishCard.opening, W / 2, 385);
+
+          // Word-wrapped Body Paragraphs
+          function drawWrappedParagraph(text, startY, maxWidth, lineHeight) {
+            const words = text.split(" ");
+            let line = "";
+            let y = startY;
+            for (let n = 0; n < words.length; n++) {
+              const testLine = line + words[n] + " ";
+              const metrics = ctx.measureText(testLine);
+              if (metrics.width > maxWidth && n > 0) {
+                ctx.fillText(line.trim(), W / 2, y);
+                line = words[n] + " ";
+                y += lineHeight;
+              } else {
+                line = testLine;
+              }
+            }
+            if (line.trim()) {
+              ctx.fillText(line.trim(), W / 2, y);
+              y += lineHeight;
+            }
+            return y;
+          }
+
+          ctx.fillStyle = "#f1f5f9";
+          ctx.font = "300 32px 'Plus Jakarta Sans', sans-serif";
+          let cursorY = 475;
+          SURPRISE_CONFIG.wishCard.fullParagraphs.forEach((para) => {
+            cursorY = drawWrappedParagraph(para, cursorY, W - 240, 52) + 34;
+          });
+
+          // Signature
+          ctx.textAlign = "right";
+          ctx.fillStyle = "#fef08a";
+          ctx.font = "italic 48px 'Cormorant Garamond', Georgia, serif";
+          ctx.fillText(SURPRISE_CONFIG.wishCard.signature, W - 135, Math.max(cursorY + 60, 1270));
+
+          // Footer Line
+          ctx.textAlign = "center";
+          ctx.fillStyle = "rgba(246, 211, 123, 0.7)";
+          ctx.font = "400 20px 'Plus Jakarta Sans', sans-serif";
+          ctx.fillText("Across the Miles • Always Yours", W / 2, H - 105);
+
+          // Trigger Download
+          try {
+            const link = document.createElement("a");
+            link.download = "Fahima-Asha-Birthday-Wish-Card.png";
+            link.href = canvas.toDataURL("image/png");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            showToast("Birthday Wish Card saved as PNG 💌");
+          } catch (err) {
+            showToast("Unable to download image in this preview frame.");
+          }
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
